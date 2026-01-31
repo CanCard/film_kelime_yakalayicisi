@@ -1,5 +1,12 @@
+# Virtual Environment
 venv/
+.env
+
+# Python
 __pycache__/
 *.pyc
-.env
-data/raw/
+
+
+# Data files
+data/raw/*
+!data/raw/.gitkeep
